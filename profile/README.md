@@ -16,7 +16,7 @@ Generative AI · enterprise system integration · technical consulting.
 
 <br>
 
-[**verhex.io**](https://verhex.io) &nbsp;·&nbsp; [Türkçe](https://verhex.io/tr) &nbsp;·&nbsp; [English](https://verhex.io/en)
+[**verhex.io**](https://verhex.com) &nbsp;·&nbsp; [Türkçe](https://verhex.com/tr) &nbsp;·&nbsp; [English](https://verhex.com/en)
 
 </div>
 
@@ -34,9 +34,9 @@ Generative AI · enterprise system integration · technical consulting.
 
 | Project | About |
 | --- | --- |
-| [**alp-discipline**](https://github.com/VerhexIO/alp-discipline) | A decision discipline for the moment a human or an AI agent meets a boundary. Four principles, five questions, four floors. |
-| [**ProcessEngine**](https://github.com/VerhexIO/ProcessEngine) | MantisBT 2.24+ workflow engine plugin — visual flow designer, conditional branching, hierarchical subprocesses, SLA tracking. |
-| [**deckent-develop**](https://github.com/VerhexIO/deckent-develop) | Agent-based orchestration system. |
+| [**alp-discipline**](https://github.com/Verhex/alp-discipline) | A decision discipline for the moment a human or an AI agent meets a boundary. Four principles, five questions, four floors. |
+| [**ProcessEngine**](https://github.com/Verhex/ProcessEngine) | MantisBT 2.24+ workflow engine plugin — visual flow designer, conditional branching, hierarchical subprocesses, SLA tracking. |
+| [**deckent-develop**](https://github.com/Verhex/deckent-develop) | Agent-based orchestration system. |
 
 <br>
 
